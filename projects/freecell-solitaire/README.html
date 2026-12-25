@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown.min.css">
+
+<style>
+body{
+    box-sizing:border-box;
+    min-width:200px;
+    max-width:900px;
+    margin:40px auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<article class="markdown-body">
+
+
+<h1 id="freecell-solitaire">freecell-solitaire</h1>
+<p>Playing FreeCell Solitaire</p>
+<h2 id="overview">Overview</h2>
+<p>This is a version of FreeCell Solitaire, a popular game. The goal is to move all 52-cards in the four foundation piles in the upper-right hand corner.</p>
+<h2 id="directions">Directions</h2>
+<p>The objective is to move all 52 cards into four foundation piles, one for each suit, in ascending order from Ace through King.</p>
+<p>The game begins with all 52 cards dealt face-up into eight columns. This is called the tableau. Unlike many other solitaire games, every card is visible face-up from the beginning.</p>
+<p>There are also four empty spaces called free cells at the top of the playing area. These cells provide temporary storage for individual cards, allowing players to rearrange the tableau and uncover cards that are needed elsewhere. Each free cell space can hold only one card.</p>
+<p>Cards in the tableau can be moved onto another card if the destination card is one rank higher and of the opposite color. For example, a red 6 can be placed on a black 7. Empty tableau columns can be used to build new sequences. Any card can be placed into an empty column.</p>
+<p>The challenge is to plan your moves carefully. Free cells are limited, and using too many of them can make it difficult to rearrange cards later. Empty columns are particularly valuable because they provide additional flexibility.</p>
+<p>The rules of the game allow you to move one card at a time. The game provides a short cut: if there are available spaces, and you would be able to move the cards legally one at a time, you can move multiple cards with one move. For example, if there is an alternating color 9-8-7 stack in the tableau, and you have 2 empty free cells, and you there is an alternating color 10 at the bottom of the different stack, you cam move the 9-8-7 directly to underneath the 10. To do this, you would only need to click on the 9, or click-and-drag the 9 to the 10.</p>
+<p>To move, you can click and drag tiles. You can also click on the title to move - it will move to a valid move matching that click, if available.</p>
+<p>There is an Undo button at the bottom that goes back one move. New Game lets you start a new game from the beginning. Hint provides a legal move you could make. Note: for version 1, it is a basic move - don&#39;t consider it the best move.</p>
+<h2 id="details">Details</h2>
+<p>Coming up with a better Hint is on the TODO list. The code just looks at the current board - it does nothing to look ahead.</p>
+<h2 id="mobile">Mobile</h2>
+<p>This game is intended to work on a tablet. Progress: TBD. Game is intended to be held in potrait mode.</p>
+<h2 id="from-release-1-build-01-06-on-12-25-26-">From Release #1 (Build 01.06 on 12/25/26)</h2>
+<ul>
+<li>Implements the base version of the game.</li>
+</ul>
+
+
+</article>
+
+</body>
+
+</html>
